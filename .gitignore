@@ -1,0 +1,15 @@
+rawdata/*
+outputs/*
+genome_index/*
+logs/*
+GenomicsData/*
+tmp/*
+source/docker-compose/*
+.snakemake/*
+results/*
+benchmarks/*
+annovar/morusdb/*
+annovar/humandb/*
+annovar/atdb/*
+annovar/outputs/*
+annovar.latest.tar.gz

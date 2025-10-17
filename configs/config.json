@@ -1,0 +1,1749 @@
+{
+   "ref_genome_fasta": {
+            "NS14": "GenomicsData/Morus_alba/00.data/NS14.new.fasta",
+            "QS1": "GenomicsData/Morus_alba/00.data/QS1.new.fasta"     
+        },
+
+    "ref_genome_gtf": {
+            "NS14_GFF": "GenomicsData/Morus_alba/00.data/NS14.gene.new.gff",
+            "QS1_GFF": "GenomicsData/Morus_alba/00.data/QS1.gene.new.gff"
+        },
+    "select_sample_id":[
+            "NS14", "QS1", "TXQ", "TTHYB", "DLZDS", "MRHY", "QPHS1", "ZPHS", "WTS", "HCS", "JS1", 
+            "JQ", "WS_RA", "ZS_LH", "SS156", "HS87", "LYHS_YH", "HS135", "ZNHS", "NS8H", "NS12H","HS14H", 
+            "S11", "CX", "S6809", "SLLK", "YDS", "MS1H", "MS3H", "MS6H", "MS10H", "ZYXY5H", "ZYXY1H", 
+            "WKL107H", "WKL9H", "KKS", "SL", "GS21H", "SN", "DYZS_H", "DD", "JWL", "GLS", "BS1", "KQ10H", "LJ408H", 
+            "T10", "G1H", "S2H", "S731", "GM44", "GM41", "YS2H", "A07JSCSS", "A15XZDCS",
+            "DZSS", "A25XAZBS", "A43SCSS", "KYGS", "PBJS", "SS403", "TS1", "S707",
+            "JH1", "TS2", "HLS1", "ZY7H", "JMS", "YF", "YH", "TS", "S711","FWS", "ZS5801", "Y2H", "SH16", "JS2", "F1H", "RSS", "TD1H",
+            "HYS", "DJPS", "TWS_Q", "TWS_H", "XS", "JBS", "SLS", "TaoS", "LES", "NCZS", "PBS", "NYH",
+            "CX49H", "ZWS", "ZGL", "S6031", "HYS1", "GM5", "GM19", "GM21", "GM23", "GM28", "GM32", "WZ1H", "WZ2H", "BDC5H", "PL2H", "CT10D2H", "LY21H", "HW2H", "GT7H",
+            "G7626", "LZS", "HPMS", "QY", "SQHY", "DYB", "LSQQ", "HPFT", "SW", "CZS", "ZYHS", "GY62", "TMHLS", "AY", "DBY", "S72C002", "S46C019", "GHM", "LSZ", "ZZB", "PTB", "Y1H",
+            "ZG1_13", "HMN", "DPTS", "AHTS", "XYQPJS", "AKDDHS", "HZS", "JS", "JH4H", "JH", "AHZS",
+            "XQ", "LS1H2", "LS44H", "LS", "FS5H", "JL", "A72RDYLGDS", "A51MZDSGS", "MZXCGS", "A75RDYLJS", "A19KYCSS",
+            "A40GJLCCS", "LS1H3", "A73HS", "QPHS", "LYQS", "NS", "NEDS", "HPTS", "LTMTS", "HPS", 
+            "HPWS", "MJS", "ZEDS", "D1H", "D4H", "D6H", "A38MLGS", "KMLS", "BTLS", "JZHS", "LNBS", "YNLS", "JS1H", "HTWS", "WJTS", "ZY3H", "HGL_GP", "YB1H", "LC3H1",
+            "BGL", "YL2H", "HYLS", "LT4H", "SM2H", "C1H", "ZP1H", "CXSS18H", "YT6H", "KC4H", "S1H", "HLS", "TYHL", "BS", "LC3H2", "LY1H"
+    ],
+    
+    "samples": [
+        {
+            "id": "NS14",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214/Reseq/NS14/NS14.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214/Reseq/NS14/NS14.Clean.R2.fq.gz"
+        },
+        {
+            "id": "QS1",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214/Reseq/QS1/QS1.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214/Reseq/QS1/QS1.Clean.R2.fq.gz"
+        },
+
+        {
+            "id": "A07JSCSS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/A07JSCSS/A07JSCSS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/A07JSCSS/A07JSCSS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "A09PSHCGS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/A09PSHCGS/A09PSHCGS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/A09PSHCGS/A09PSHCGS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "A15XZDCS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/A15XZDCS/A15XZDCS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/A15XZDCS/A15XZDCS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "A19KYCSS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/A19KYCSS/A19KYCSS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/A19KYCSS/A19KYCSS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "A24XAZCGS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/A24XAZCGS/A24XAZCGS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/A24XAZCGS/A24XAZCGS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "A25XAZBS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/A25XAZBS/A25XAZBS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/A25XAZBS/A25XAZBS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "A38MLGS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/A38MLGS/A38MLGS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/A38MLGS/A38MLGS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "A40GJLCCS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/A40GJLCCS/A40GJLCCS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/A40GJLCCS/A40GJLCCS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "A43SCSS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/A43SCSS/A43SCSS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/A43SCSS/A43SCSS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "A51MZDSGS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/A51MZDSGS/A51MZDSGS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/A51MZDSGS/A51MZDSGS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "A72RDYLGDS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/A72RDYLGDS/A72RDYLGDS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/A72RDYLGDS/A72RDYLGDS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "A73HS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/A73HS/A73HS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/A73HS/A73HS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "A75RDYLJS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/A75RDYLJS/A75RDYLJS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/A75RDYLJS/A75RDYLJS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "AHTS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/AHTS/AHTS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/AHTS/AHTS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "AHZS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/AHZS/AHZS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/AHZS/AHZS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "AKDDHS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/AKDDHS/AKDDHS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/AKDDHS/AKDDHS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "AY",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/AY/AY.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/AY/AY.Clean.R2.fq.gz"
+        },
+        {
+            "id": "BDC5H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/BDC5H/BDC5H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/BDC5H/BDC5H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "BGL",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/BGL/BGL.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/BGL/BGL.Clean.R2.fq.gz"
+        },
+        {
+            "id": "BS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/BS/BS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/BS/BS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "BS1",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/BS1/BS1.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/BS1/BS1.Clean.R2.fq.gz"
+        },
+        {
+            "id": "BTLS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/BTLS/BTLS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/BTLS/BTLS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "C1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/C1H/C1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/C1H/C1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "CT10D2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/CT10D2H/CT10D2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/CT10D2H/CT10D2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "CX",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/CX/CX.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/CX/CX.Clean.R2.fq.gz"
+        },
+        {
+            "id": "CX49H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/CX49H/CX49H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/CX49H/CX49H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "CXSS18H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/CXSS18H/CXSS18H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/CXSS18H/CXSS18H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "CZS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/CZS/CZS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/CZS/CZS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "D1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/D1H/D1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/D1H/D1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "D4H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/D4H/D4H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/D4H/D4H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "D6H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/D6H/D6H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/D6H/D6H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "DBY",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/DBY/DBY.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/DBY/DBY.Clean.R2.fq.gz"
+        },
+        {
+            "id": "DD",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/DD/DD.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/DD/DD.Clean.R2.fq.gz"
+        },
+        {
+            "id": "DJPS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/DJPS/DJPS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/DJPS/DJPS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "DLZDS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/DLZDS/DLZDS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/DLZDS/DLZDS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "DPTS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/DPTS/DPTS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/DPTS/DPTS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "DYB",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/DYB/DYB.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/DYB/DYB.Clean.R2.fq.gz"
+        },
+        {
+            "id": "DYZS_H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/DYZS_H/DYZS_H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/DYZS_H/DYZS_H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "F1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/F1H/F1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/F1H/F1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "FS5H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/FS5H/FS5H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/FS5H/FS5H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/G1H/G1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/G1H/G1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_GSBS1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/G_GSBS1H/G_GSBS1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/G_GSBS1H/G_GSBS1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_HSSX",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/G_HSSX/G_HSSX.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/G_HSSX/G_HSSX.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_JXBS2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/G_JXBS2H/G_JXBS2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/G_JXBS2H/G_JXBS2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "GLS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/GLS/GLS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/GLS/GLS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "GM23",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/GM23/GM23.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/GM23/GM23.Clean.R2.fq.gz"
+        },
+        {
+            "id": "GM41",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/GM41/GM41.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/GM41/GM41.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_NBQZ1",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/G_NBQZ1/G_NBQZ1.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/G_NBQZ1/G_NBQZ1.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_NBQZ2",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/G_NBQZ2/G_NBQZ2.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/G_NBQZ2/G_NBQZ2.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_SFBS1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/G_SFBS1H/G_SFBS1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/G_SFBS1H/G_SFBS1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_THBS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/G_THBS/G_THBS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/G_THBS/G_THBS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HLS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/HLS/HLS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/HLS/HLS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HMN",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/HMN/HMN.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/HMN/HMN.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HPMS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/HPMS/HPMS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/HPMS/HPMS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HPS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/HPS/HPS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/HPS/HPS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HPTS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/HPTS/HPTS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/HPTS/HPTS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HS135",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/HS135/HS135.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/HS135/HS135.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HS87",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/HS87/HS87.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/HS87/HS87.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HYS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/HYS/HYS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/HYS/HYS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HYS1",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/HYS1/HYS1.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/HYS1/HYS1.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HZS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/HZS/HZS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/HZS/HZS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "JBS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/JBS/JBS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/JBS/JBS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "JH",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/JH/JH.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/JH/JH.Clean.R2.fq.gz"
+        },
+        {
+            "id": "JH1",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/JH1/JH1.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/JH1/JH1.Clean.R2.fq.gz"
+        },
+        {
+            "id": "JH4H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/JH4H/JH4H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/JH4H/JH4H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "JMS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/JMS/JMS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/JMS/JMS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "JS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/JS/JS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/JS/JS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "JS1",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/JS1/JS1.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/JS1/JS1.Clean.R2.fq.gz"
+        },
+        {
+            "id": "JS2",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/JS2/JS2.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/JS2/JS2.Clean.R2.fq.gz"
+        },
+        {
+            "id": "JWL",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/JWL/JWL.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/JWL/JWL.Clean.R2.fq.gz"
+        },
+        {
+            "id": "JZHS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/JZHS/JZHS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/JZHS/JZHS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "KC4H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/KC4H/KC4H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/KC4H/KC4H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "KKS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/KKS/KKS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/KKS/KKS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "KMLS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/KMLS/KMLS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/KMLS/KMLS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "KQ10H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/KQ10H/KQ10H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/KQ10H/KQ10H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "KYGS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/KYGS/KYGS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/KYGS/KYGS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LC3H1",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LC3H1/LC3H1.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LC3H1/LC3H1.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LC3H2",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LC3H2/LC3H2.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LC3H2/LC3H2.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LES",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LES/LES.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LES/LES.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LJ408H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LJ408H/LJ408H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LJ408H/LJ408H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LNBS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LNBS/LNBS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LNBS/LNBS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LS/LS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LS/LS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LS1H2",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LS1H2/LS1H2.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LS1H2/LS1H2.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LS1H3",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LS1H3/LS1H3.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LS1H3/LS1H3.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LS44H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LS44H/LS44H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LS44H/LS44H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LSQQ",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LSQQ/LSQQ.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LSQQ/LSQQ.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LSZ",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LSZ/LSZ.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LSZ/LSZ.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LT4H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LT4H/LT4H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LT4H/LT4H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LTMTS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LTMTS/LTMTS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LTMTS/LTMTS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LY1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LY1H/LY1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LY1H/LY1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LY21H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LY21H/LY21H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LY21H/LY21H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LYHS_YH",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LYHS_YH/LYHS_YH.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LYHS_YH/LYHS_YH.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LZS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/LZS/LZS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/LZS/LZS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "MJS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/MJS/MJS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/MJS/MJS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "MRHY",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/MRHY/MRHY.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/MRHY/MRHY.Clean.R2.fq.gz"
+        },
+        {
+            "id": "MS10H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/MS10H/MS10H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/MS10H/MS10H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "MS1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/MS1H/MS1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/MS1H/MS1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "MS3H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/MS3H/MS3H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/MS3H/MS3H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "MS6H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/MS6H/MS6H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/MS6H/MS6H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "MZXCGS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/MZXCGS/MZXCGS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/MZXCGS/MZXCGS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "NCZS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/NCZS/NCZS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/NCZS/NCZS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "NEDS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/NEDS/NEDS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/NEDS/NEDS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "NS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/NS/NS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/NS/NS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "NS8H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/NS8H/NS8H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/NS8H/NS8H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "PL2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/PL2H/PL2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/PL2H/PL2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "PTB",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/PTB/PTB.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/PTB/PTB.Clean.R2.fq.gz"
+        },
+        {
+            "id": "S11",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/S11/S11.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/S11/S11.Clean.R2.fq.gz"
+        },
+        {
+            "id": "S6809",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/S6809/S6809.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/S6809/S6809.Clean.R2.fq.gz"
+        },
+        {
+            "id": "S707",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/S707/S707.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/S707/S707.Clean.R2.fq.gz"
+        },
+        {
+            "id": "S731",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/S731/S731.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/S731/S731.Clean.R2.fq.gz"
+        },
+        {
+            "id": "SL",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/SL/SL.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/SL/SL.Clean.R2.fq.gz"
+        },
+        {
+            "id": "SLLK",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/SLLK/SLLK.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/SLLK/SLLK.Clean.R2.fq.gz"
+        },
+        {
+            "id": "SLS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/SLS/SLS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/SLS/SLS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "SS403",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/SS403/SS403.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/SS403/SS403.Clean.R2.fq.gz"
+        },
+        {
+            "id": "SW",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/SW/SW.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/SW/SW.Clean.R2.fq.gz"
+        },
+        {
+            "id": "TD1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/TD1H/TD1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/TD1H/TD1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "TMSMS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/TMSMS/TMSMS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/TMSMS/TMSMS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "TS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/TS/TS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/TS/TS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "TS1",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/TS1/TS1.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/TS1/TS1.Clean.R2.fq.gz"
+        },
+        {
+            "id": "TS2",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/TS2/TS2.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/TS2/TS2.Clean.R2.fq.gz"
+        },
+        {
+            "id": "TTHYB",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/TTHYB/TTHYB.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/TTHYB/TTHYB.Clean.R2.fq.gz"
+        },
+        {
+            "id": "TWS_H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/TWS_H/TWS_H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/TWS_H/TWS_H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "TWS_Q",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/TWS_Q/TWS_Q.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/TWS_Q/TWS_Q.Clean.R2.fq.gz"
+        },
+        {
+            "id": "WKL9H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/WKL9H/WKL9H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/WKL9H/WKL9H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "WS_RA",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/WS_RA/WS_RA.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/WS_RA/WS_RA.Clean.R2.fq.gz"
+        },
+        {
+            "id": "XS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/XS/XS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/XS/XS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "XYQPJS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/XYQPJS/XYQPJS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/XYQPJS/XYQPJS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "YDS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/YDS/YDS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/YDS/YDS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "YNLS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/YNLS/YNLS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/YNLS/YNLS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "YS2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/YS2H/YS2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/YS2H/YS2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZG1_13",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/ZG1_13/ZG1_13.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/ZG1_13/ZG1_13.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZS_LH",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/ZS_LH/ZS_LH.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/ZS_LH/ZS_LH.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZWS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/ZWS/ZWS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/ZWS/ZWS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZYHS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/HT2020-15214-population/ZYHS/ZYHS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/HT2020-15214-population/ZYHS/ZYHS.Clean.R2.fq.gz"
+        },
+
+
+
+
+
+
+        {
+            "id": "DZSS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/DZSS/DZSS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/DZSS/DZSS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "FWS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/FWS/FWS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/FWS/FWS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G7626",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G7626/G7626.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G7626/G7626.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_ATSBS3H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_ATSBS3H/G_ATSBS3H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_ATSBS3H/G_ATSBS3H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_BJDX1",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_BJDX1/G_BJDX1.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_BJDX1/G_BJDX1.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_BJDX2",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_BJDX2/G_BJDX2.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_BJDX2/G_BJDX2.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_BJDX3",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_BJDX3/G_BJDX3.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_BJDX3/G_BJDX3.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_BMSBS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_BMSBS/G_BMSBS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_BMSBS/G_BMSBS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_DFTTC",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_DFTTC/G_DFTTC.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_DFTTC/G_DFTTC.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_GZS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_GZS/G_GZS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_GZS/G_GZS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_HEBBS2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_HEBBS2H/G_HEBBS2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_HEBBS2H/G_HEBBS2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "GHM",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/GHM/GHM.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/GHM/GHM.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_KYS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_KYS/G_KYS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_KYS/G_KYS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_LQLS3H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_LQLS3H/G_LQLS3H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_LQLS3H/G_LQLS3H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "GM19",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/GM19/GM19.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/GM19/GM19.Clean.R2.fq.gz"
+        },
+        {
+            "id": "GM21",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/GM21/GM21.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/GM21/GM21.Clean.R2.fq.gz"
+        },
+        {
+            "id": "GM28",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/GM28/GM28.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/GM28/GM28.Clean.R2.fq.gz"
+        },
+        {
+            "id": "GM32",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/GM32/GM32.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/GM32/GM32.Clean.R2.fq.gz"
+        },
+        {
+            "id": "GM44",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/GM44/GM44.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/GM44/GM44.Clean.R2.fq.gz"
+        },
+        {
+            "id": "GM5",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/GM5/GM5.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/GM5/GM5.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_MYD3H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_MYD3H/G_MYD3H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_MYD3H/G_MYD3H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_NBQZ3",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_NBQZ3/G_NBQZ3.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_NBQZ3/G_NBQZ3.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_NYXYHCS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_NYXYHCS/G_NYXYHCS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_NYXYHCS/G_NYXYHCS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_PSBS2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_PSBS2H/G_PSBS2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_PSBS2H/G_PSBS2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_QSBS2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_QSBS2H/G_QSBS2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_QSBS2H/G_QSBS2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_QXGGZXZ",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_QXGGZXZ/G_QXGGZXZ.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_QXGGZXZ/G_QXGGZXZ.Clean.R2.fq.gz"
+        },
+        {
+            "id": "GS21H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/GS21H/GS21H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/GS21H/GS21H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "GT7H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/GT7H/GT7H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/GT7H/GT7H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_THBS1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_THBS1H/G_THBS1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_THBS1H/G_THBS1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_XJ1",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ1/G_XJ1.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ1/G_XJ1.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_XJ2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ2H/G_XJ2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ2H/G_XJ2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_XJ3",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ3/G_XJ3.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ3/G_XJ3.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_XJ4",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ4/G_XJ4.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ4/G_XJ4.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_XJ4H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ4H/G_XJ4H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ4H/G_XJ4H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_XJ5",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ5/G_XJ5.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ5/G_XJ5.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_XJ5H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ5H/G_XJ5H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_XJ5H/G_XJ5H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_XJWL",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_XJWL/G_XJWL.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_XJWL/G_XJWL.Clean.R2.fq.gz"
+        },
+        {
+            "id": "GY62",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/GY62/GY62.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/GY62/GY62.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_YHCPS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_YHCPS/G_YHCPS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_YHCPS/G_YHCPS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_YHJZS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_YHJZS/G_YHJZS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_YHJZS/G_YHJZS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_YHJZS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_YHJZS/G_YHJZS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_YHJZS/G_YHJZS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_YN2",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_YN2/G_YN2.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_YN2/G_YN2.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_YN3",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_YN3/G_YN3.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_YN3/G_YN3.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_YTBS1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_YTBS1H/G_YTBS1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_YTBS1H/G_YTBS1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_ZCBS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_ZCBS/G_ZCBS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_ZCBS/G_ZCBS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "G_ZCLS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/G_ZCLS/G_ZCLS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/G_ZCLS/G_ZCLS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HCS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/HCS/HCS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/HCS/HCS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HGL_GP",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/HGL_GP/HGL_GP.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/HGL_GP/HGL_GP.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HLS1",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/HLS1/HLS1.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/HLS1/HLS1.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HPFT",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/HPFT/HPFT.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/HPFT/HPFT.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HPWS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/HPWS/HPWS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/HPWS/HPWS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HS14H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/HS14H/HS14H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/HS14H/HS14H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HTWS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/HTWS/HTWS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/HTWS/HTWS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HW2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/HW2H/HW2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/HW2H/HW2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "HYLS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/HYLS/HYLS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/HYLS/HYLS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "JL",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/JL/JL.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/JL/JL.Clean.R2.fq.gz"
+        },
+        {
+            "id": "JQ",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/JQ/JQ.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/JQ/JQ.Clean.R2.fq.gz"
+        },
+        {
+            "id": "JS1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/JS1H/JS1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/JS1H/JS1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "LYQS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/LYQS/LYQS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/LYQS/LYQS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "NS12H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/NS12H/NS12H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/NS12H/NS12H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "NYH",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/NYH/NYH.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/NYH/NYH.Clean.R2.fq.gz"
+        },
+        {
+            "id": "PBJS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/PBJS/PBJS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/PBJS/PBJS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "PBS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/PBS/PBS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/PBS/PBS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "QPHS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/QPHS/QPHS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/QPHS/QPHS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "QPHS1",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/QPHS1/QPHS1.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/QPHS1/QPHS1.Clean.R2.fq.gz"
+        },
+        {
+            "id": "QY",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/QY/QY.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/QY/QY.Clean.R2.fq.gz"
+        },
+        {
+            "id": "RSS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/RSS/RSS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/RSS/RSS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "S1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/S1H/S1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/S1H/S1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "S2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/S2H/S2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/S2H/S2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "S46C019",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/S46C019/S46C019.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/S46C019/S46C019.Clean.R2.fq.gz"
+        },
+        {
+            "id": "S6031",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/S6031/S6031.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/S6031/S6031.Clean.R2.fq.gz"
+        },
+        {
+            "id": "S711",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/S711/S711.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/S711/S711.Clean.R2.fq.gz"
+        },
+        {
+            "id": "S72C002",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/S72C002/S72C002.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/S72C002/S72C002.Clean.R2.fq.gz"
+        },
+        {
+            "id": "SH16",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/SH16/SH16.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/SH16/SH16.Clean.R2.fq.gz"
+        },
+        {
+            "id": "SM2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/SM2H/SM2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/SM2H/SM2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "SN",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/SN/SN.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/SN/SN.Clean.R2.fq.gz"
+        },
+        {
+            "id": "SQHY",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/SQHY/SQHY.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/SQHY/SQHY.Clean.R2.fq.gz"
+        },
+        {
+            "id": "SS156",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/SS156/SS156.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/SS156/SS156.Clean.R2.fq.gz"
+        },
+        {
+            "id": "T10",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/T10/T10.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/T10/T10.Clean.R2.fq.gz"
+        },
+        {
+            "id": "TaoS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/TaoS/TaoS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/TaoS/TaoS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "TMHLS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/TMHLS/TMHLS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/TMHLS/TMHLS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "TXQ",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/TXQ/TXQ.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/TXQ/TXQ.Clean.R2.fq.gz"
+        },
+        {
+            "id": "TYHL",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/TYHL/TYHL.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/TYHL/TYHL.Clean.R2.fq.gz"
+        },
+        {
+            "id": "WJTS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/WJTS/WJTS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/WJTS/WJTS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "WKL107H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/WKL107H/WKL107H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/WKL107H/WKL107H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "WTS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/WTS/WTS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/WTS/WTS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "WZ1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/WZ1H/WZ1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/WZ1H/WZ1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "WZ2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/WZ2H/WZ2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/WZ2H/WZ2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "XQ",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/XQ/XQ.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/XQ/XQ.Clean.R2.fq.gz"
+        },
+        {
+            "id": "Y1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/Y1H/Y1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/Y1H/Y1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "Y2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/Y2H/Y2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/Y2H/Y2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "YB1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/YB1H/YB1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/YB1H/YB1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "YF",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/YF/YF.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/YF/YF.Clean.R2.fq.gz"
+        },
+        {
+            "id": "YH",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/YH/YH.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/YH/YH.Clean.R2.fq.gz"
+        },
+        {
+            "id": "YL2H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/YL2H/YL2H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/YL2H/YL2H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "YT6H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/YT6H/YT6H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/YT6H/YT6H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZEDS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/ZEDS/ZEDS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/ZEDS/ZEDS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZGL",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/ZGL/ZGL.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/ZGL/ZGL.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZNHS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/ZNHS/ZNHS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/ZNHS/ZNHS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZP1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/ZP1H/ZP1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/ZP1H/ZP1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZPHS",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/ZPHS/ZPHS.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/ZPHS/ZPHS.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZS5801",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/ZS5801/ZS5801.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/ZS5801/ZS5801.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZY3H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/ZY3H/ZY3H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/ZY3H/ZY3H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZY7H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/ZY7H/ZY7H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/ZY7H/ZY7H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZYXY1H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/ZYXY1H/ZYXY1H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/ZYXY1H/ZYXY1H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZYXY5H",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/ZYXY5H/ZYXY5H.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/ZYXY5H/ZYXY5H.Clean.R2.fq.gz"
+        },
+        {
+            "id": "ZZB",
+            "tissue": "xylem",
+            "species": "mulberry",
+            "fq1": "rawdata/需要上传的rawdata/POPULATION 2/ZZB/ZZB.Clean.R1.fq.gz",
+            "fq2": "rawdata/需要上传的rawdata/POPULATION 2/ZZB/ZZB.Clean.R2.fq.gz"
+        }
+
+       
+
+
+
+        
+
+
+    ]
+
+
+}
